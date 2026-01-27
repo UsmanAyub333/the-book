@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Before the Light Was Spoken</title>
+
+  <meta name="description" content="Before the Light Was Spoken — a quiet, reverent introduction and direct path to purchase." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#f4eddc" />
+
+  <meta property="og:title" content="Before the Light Was Spoken" />
+  <meta property="og:description" content="A quiet, reverent introduction and direct path to purchase." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/front-cover-standing-mock-3.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cardo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Book",
+    "name":"Before the Light Was Spoken",
+    "author":{"@type":"Person","name":"Bruce Walker"},
+    "image":"assets/front-cover-standing-mock-3.png"
+  }
+  </script>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">Before the Light Was Spoken</div>
+      <div class="topActions">
+        <a id="topPaperbackBtn" class="btn primary" href="#" target="_blank" rel="noopener noreferrer">Paperback</a>
+        <a id="topEbookBtn" class="btn" href="#" target="_blank" rel="noopener noreferrer">eBook</a>
+      </div>
+    </div>
+
+    <div class="sheet">
+      <div class="hero">
+        <div class="heroMedia">
+          <img
+            id="openCover"
+            src="assets/front-cover-standing-mock-3.png"
+            alt="Before the Light Was Spoken — book cover"
+            width="1473"
+            height="2048"
+            loading="eager"
+          />
+        </div>
+
+        <div class="heroCopy">
+          <h1 class="title">Before the Light Was Spoken</h1>
+          <p class="subtitle">
+            What if faith is not lost in the places we were warned about, but quietly strained in the places we were told were safe?
+          </p>
+
+          <div class="ctaCard">
+            <div class="ctaRow">
+              <a id="paperbackBtn" class="btn primary" href="#" target="_blank" rel="noopener noreferrer">Buy Paperback</a>
+              <a id="ebookBtn" class="btn" href="#" target="_blank" rel="noopener noreferrer">Buy Kindle eBook</a>
+              <a class="btn ghost" href="#about">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <div id="about" class="section">
+        <div class="h">About the Book</div>
+        <div class="reading">
+          <div class="prose">
+            <p>
+              <strong>This book</strong> is written for those who still believe, yet feel disoriented, for those who value truth over appearance, faith over fear, and honesty over performance. It speaks to readers who have found more genuine fellowship in unexpected places than in polished rooms, and who are not walking away from their faith, but toward it without filters. It lingers with the recognition that belief is often shaped by what faith has already entrusted itself to, and that when faith is tested, what we believe is sometimes the first thing to shift. This is not a call to abandon faith, but to walk it out in the light, where truth can be tested and obedience can stand without applause.
+            </p>
+
+            <div class="fade-sep" aria-hidden="true"></div>
+
+            <p>
+              This book speaks from within a lived space that many recognize, even if they have never put words to it. It considers the difference between presence and relationship, between moments of spiritual intensity and a walk that continues when the room is empty. Without accusation or instruction, these pages linger with what is often sensed but left unspoken, that faith shaped primarily by gatherings can feel uncertain when separated from them. The book does not seek to resolve this for the reader, but remains present within it, walking honestly in the light where truth may be tested without performance or fear.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <div class="section">
+        <div class="h">About the Author</div>
+        <div class="reading">
+          <div class="prose">
+            <p>
+              <strong>Bruce Walker</strong> is the author of <em>Before the Light Was Spoken</em>, <em>The Shofar and the Flame</em>. He has been married to his wife, Tonda, for 43 years. A small business owner for more than 25 years, he divides his time between his work and a family farm in the mountains, where life is shaped by stewardship, continuity, and generational care. Bruce and Tonda have three children and ten grandchildren. He stands behind this book and invites readers to encounter the work on its own terms.
+            </p>
+
+            <div class="fade-sep" aria-hidden="true"></div>
+
+            <div class="actionsRow">
+              <button id="openBackCover" class="btn ghost" type="button">View Back Cover</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      © <span id="y"></span> — Before the Light Was Spoken
+    </footer>
+  </div>
+
+  <!-- Back Cover Modal -->
+  <div id="backCoverModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Back cover preview">
+    <div class="modalPanel" role="document">
+      <div class="modalTop">
+        <div class="modalTitle">Back Cover</div>
+        <button id="closeBackCover" class="btn" type="button">Close</button>
+      </div>
+      <div class="modalBody">
+        <img
+          src="assets/back-cover-and-spine.png"
+          alt="Back cover and spine"
+          width="1460"
+          height="2048"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Cover Modal -->
+  <div id="coverModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Cover preview">
+    <div class="modalPanel" role="document">
+      <div class="modalTop">
+        <div class="modalTitle">Cover</div>
+        <button id="closeCover" class="btn" type="button">Close</button>
+      </div>
+      <div class="modalBody">
+        <img
+          src="assets/front-cover-standing-mock-3.png"
+          alt="Front cover"
+          width="1473"
+          height="2048"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Before the Light Was Spoken</title>
+
+  <!-- SEO basics -->
+  <meta name="description" content="Before the Light Was Spoken — a quiet, reverent introduction and direct path to purchase." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Before the Light Was Spoken" />
+  <meta property="og:description" content="A quiet, reverent introduction and direct path to purchase." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/front-cover-standing-mock-3.png" />
+
+  <!-- Sacred fonts (readable + reverent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cardo:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Minimal Book schema -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Book",
+    "name":"Before the Light Was Spoken",
+    "author":{"@type":"Person","name":"Bruce Walker"},
+    "image":"assets/front-cover-standing-mock-3.png"
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg0:#0b0b0c;
+      --bg1:#141214;
+      --warm:#b8893e;
+
+      --ink: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.72);
+      --hair: rgba(255,255,255,.12);
+
+      --max: 980px;
+      --r: 18px;
+
+      --fontSacred: "Cinzel", Georgia, serif;
+      --fontBody: "Cardo", Georgia, serif;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: var(--fontBody);
+      color: var(--ink);
+      line-height: 1.78;
+      background: var(--bg0);
+      overflow-x:hidden;
+    }
+
+    /* Unified background (fixed layer; no repeating feel on scroll) */
+    body::before{
+      content:"";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(900px 520px at 78% 10%, rgba(184,137,62,.22), rgba(184,137,62,0) 60%),
+        radial-gradient(700px 420px at 18% 0%, rgba(255,255,255,.06), rgba(255,255,255,0) 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      transform: translateZ(0);
+    }
+
+    a{ color:inherit; }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 26px 18px 72px;
+    }
+
+    .topbar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      padding: 6px 2px 22px;
+    }
+
+    .brand{
+      font-family: var(--fontSacred);
+      font-weight:600;
+      letter-spacing:.35px;
+      font-size: 20px;
+      color: rgba(255,255,255,.92);
+    }
+
+    .topActions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:flex-end;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.18);
+      background: rgba(255,255,255,.06);
+      text-decoration:none;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: .2px;
+      transition: transform .05s ease, background .15s ease, border-color .15s ease;
+      white-space:nowrap;
+      backdrop-filter: blur(6px);
+      cursor:pointer;
+      font-family: var(--fontSacred);
+    }
+    .btn:hover{ background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.28); }
+    .btn:active{ transform: translateY(1px); }
+
+    .btn.primary{
+      background: rgba(184,137,62,.18);
+      border-color: rgba(184,137,62,.42);
+    }
+    .btn.primary:hover{
+      background: rgba(184,137,62,.24);
+      border-color: rgba(184,137,62,.55);
+    }
+    .btn.ghost{
+      background: transparent;
+      color: white;
+      border-color: rgba(255,255,255,.14);
+    }
+    .btn.ghost:hover{
+      background: rgba(255,255,255,.06);
+      border-color: rgba(255,255,255,.24);
+    }
+
+    .card{
+      border-radius: var(--r);
+      border: 1px solid rgba(255,255,255,.10);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      box-shadow: 0 30px 80px rgba(0,0,0,.35);
+      overflow:hidden;
+    }
+
+    .hero{
+      display:grid;
+      grid-template-columns: 1.25fr .85fr;
+      gap: 22px;
+      padding: 26px;
+      align-items:center;
+    }
+
+    .title{
+      font-family: var(--fontSacred);
+      font-size: 46px;
+      line-height: 1.06;
+      margin: 0 0 10px;
+      font-weight: 600;
+      letter-spacing: .35px;
+    }
+
+    .subtitle{
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 62ch;
+      letter-spacing: .1px;
+    }
+
+    .ctaRow{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+      margin-top: 10px;
+    }
+
+    .metaNote{
+      margin-top: 14px;
+      font-size: 12px;
+      color: rgba(255,255,255,.55);
+    }
+
+    .heroMedia{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding: 6px;
+    }
+
+    .heroMedia img{
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 26px 70px rgba(0,0,0,.55);
+      border: 1px solid rgba(255,255,255,.12);
+      transform: translateZ(0) scale(1.02);
+      transform-origin: center;
+      cursor: zoom-in;
+      transition: transform .18s ease;
+    }
+    .heroMedia img:hover{
+      transform: translateZ(0) scale(1.04);
+    }
+
+    .divider{ height:1px; background: rgba(255,255,255,.10); }
+
+    /* Soft fade separator line */
+    .fade-sep{
+      height: 1px;
+      width: min(540px, 86%);
+      margin: 45px auto;
+      background: linear-gradient(
+        90deg,
+        rgba(255,255,255,0) 0%,
+        rgba(255,255,255,.14) 18%,
+        rgba(255,255,255,.45) 50%,
+        rgba(255,255,255,.14) 82%,
+        rgba(255,255,255,0) 100%
+      );
+      filter: drop-shadow(0 0 6px rgba(184,137,62,.10));
+    }
+
+    .section{ padding: 26px; }
+
+    .h{
+      font-family: var(--fontSacred);
+      font-weight:600;
+      letter-spacing:.35px;
+      font-size: 18px;
+      margin: 0 0 12px;
+      margin-top: 25px;
+      color: rgba(255,255,255,.92);
+    }
+
+    .prose{
+      font-size: 18px;
+      color: rgba(255,255,255,.88);
+      padding: 35px;
+    }
+    .prose p{ margin: 0 0 14px; }
+
+    footer{
+      margin-top: 45px;
+      text-align:center;
+      color: rgba(255,255,255,.50);
+      font-size: 12px;
+    }
+
+    /* ===== Glimpses (Gallery) ===== */
+    .glimpses{
+      text-align:center;
+    }
+
+    .glimpsesGrid{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;  /* ✅ middle aligned horizontally */
+      align-items:center;
+      gap: 14px;
+      padding: 10px 18px 26px;
+    }
+
+    .gItem{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:10px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      box-shadow: 0 18px 60px rgba(0,0,0,.32);
+      padding: 12px;
+      cursor: zoom-in;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease, box-shadow .12s ease;
+      outline:none;
+    }
+    .gItem:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.06);
+      border-color: rgba(255,255,255,.18);
+      box-shadow: 0 22px 80px rgba(0,0,0,.40);
+    }
+
+    /* ✅ Image adopts intrinsic aspect; capped for layout */
+    .gItem img{
+      display:block;
+      width: auto;
+      height: auto;
+      max-width: 300px;
+      max-height: 240px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.03);
+    }
+
+    .gCap{
+      font-family: var(--fontSacred);
+      font-size: 12px;
+      letter-spacing:.2px;
+      color: rgba(255,255,255,.70);
+      text-align:center;
+      max-width: 300px;
+    }
+
+    @media (max-width: 420px){
+      .gItem img{ max-width: 86vw; max-height: 55vh; }
+      .gCap{ max-width: 86vw; }
+    }
+
+    /* Modal / lightbox */
+    .modal{
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      background: rgba(0,0,0,.70);
+      backdrop-filter: blur(8px);
+      z-index: 999;
+    }
+    .modal[aria-hidden="false"]{ display:flex; }
+
+    .modalPanel{
+      width: min(980px, 96vw);
+      max-height: 90vh;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      box-shadow: 0 40px 120px rgba(0,0,0,.65);
+      overflow: hidden;
+      display:flex;
+      flex-direction: column;
+    }
+
+    .modalTop{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255,255,255,.10);
+    }
+
+    .modalTitle{
+      font-family: var(--fontSacred);
+      font-weight:600;
+      font-size: 16px;
+      letter-spacing:.35px;
+      color: rgba(255,255,255,.92);
+    }
+
+    .modalBody{
+      padding: 14px;
+      overflow:auto;
+      overflow-x:hidden;
+    }
+
+    /* ✅ No forced width; keep image only, no horizontal scroll */
+    .modalBody img{
+      display:block;
+      width:auto;
+      height:auto;
+      max-width: 100%;
+      max-height: 76vh;
+      margin: 0 auto;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.10);
+      transform: scale(1.02);
+      transform-origin: center;
+    }
+
+    .about {
+      text-align: center;
+      margin-top: 25px !important;
+    }
+
+    @media (max-width: 900px){
+      .hero{ grid-template-columns: 1fr; }
+      .title{ font-size: 38px; }
+      .heroMedia{ order:-1; }
+      .heroMedia img{ max-width: 420px; }
+      .brand{ font-size: 18px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">Before the Light Was Spoken</div>
+      <div class="topActions">
+        <a id="topPaperbackBtn" class="btn primary" href="#" target="_blank" rel="noopener noreferrer">Paperback</a>
+        <a id="topEbookBtn" class="btn" href="#" target="_blank" rel="noopener noreferrer">eBook</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="hero">
+        <div>
+          <h1 class="title">Before the Light Was Spoken</h1>
+          <p class="subtitle">
+            What if faith is not lost in the places we were warned about, but quietly strained in the places we were told were safe?
+          </p>
+
+          <div class="ctaRow">
+            <a id="paperbackBtn" class="btn primary" href="#" target="_blank" rel="noopener noreferrer">Buy Paperback</a>
+            <a id="ebookBtn" class="btn" href="#" target="_blank" rel="noopener noreferrer">Buy Kindle eBook</a>
+            <a class="btn ghost" href="#about">Read More</a>
+            <a class="btn ghost" href="#glimpses">Glimpses</a>
+          </div>
+
+          <div class="metaNote">Available on Amazon (Kindle + Paperback).</div>
+        </div>
+
+        <div class="heroMedia">
+          <img
+            id="openCover"
+            src="assets/front-cover-standing-mock-3.png"
+            alt="Before the Light Was Spoken — book cover"
+            width="1473"
+            height="2048"
+            loading="eager"
+          />
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div id="about" class="section about">
+        <div class="h">About the Book</div>
+        <div class="prose about">
+          <p>
+            <strong>This book</strong> is written for those who still believe, yet feel disoriented, for those who value truth over appearance, faith over fear, and honesty over performance. It speaks to readers who have found more genuine fellowship in unexpected places than in polished rooms, and who are not walking away from their faith, but toward it without filters. It lingers with the recognition that belief is often shaped by what faith has already entrusted itself to, and that when faith is tested, what we believe is sometimes the first thing to shift. This is not a call to abandon faith, but to walk it out in the light, where truth can be tested and obedience can stand without applause.
+          </p>
+
+          <div class="fade-sep" aria-hidden="true"></div>
+
+          <p>
+            This book speaks from within a lived space that many recognize, even if they have never put words to it. It considers the difference between presence and relationship, between moments of spiritual intensity and a walk that continues when the room is empty. Without accusation or instruction, these pages linger with what is often sensed but left unspoken, that faith shaped primarily by gatherings can feel uncertain when separated from them. The book does not seek to resolve this for the reader, but remains present within it, walking honestly in the light where truth may be tested without performance or fear.
+          </p>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- ✅ NEW: GLIMPSES (Gallery) section -->
+      <div id="glimpses" class="section glimpses">
+        <div class="h">Glimpses</div>
+        <div class="prose" style="padding-top: 10px; padding-bottom: 18px;">
+          A few quiet views of the book’s cover and details.
+        </div>
+
+        <div class="glimpsesGrid">
+          <div class="gItem" role="button" tabindex="0" data-full="assets/front-cover-standing-mock-3.png" data-title="Front cover (standing)">
+            <img src="assets/front-cover-standing-mock-3.png" alt="Front cover (standing)" loading="lazy">
+            <div class="gCap">Front cover (standing)</div>
+          </div>
+
+          <div class="gItem" role="button" tabindex="0" data-full="assets/front-cover-mock-2.png" data-title="Front cover (mock)">
+            <img src="assets/front-cover-mock-2.png" alt="Front cover (mock)" loading="lazy">
+            <div class="gCap">Front cover (mock)</div>
+          </div>
+
+          <div class="gItem" role="button" tabindex="0" data-full="assets/front-and-spine-standing-cover-mock-1.png" data-title="Front + spine (standing)">
+            <img src="assets/front-and-spine-standing-cover-mock-1.png" alt="Front + spine (standing)" loading="lazy">
+            <div class="gCap">Front + spine (standing)</div>
+          </div>
+
+          <div class="gItem" role="button" tabindex="0" data-full="assets/front-cover-and-spine.png" data-title="Front + spine">
+            <img src="assets/front-cover-and-spine.png" alt="Front + spine" loading="lazy">
+            <div class="gCap">Front + spine</div>
+          </div>
+
+          <div class="gItem" role="button" tabindex="0" data-full="assets/back-and-spine-standing-cover-mock-4.png" data-title="Back + spine (standing)">
+            <img src="assets/back-and-spine-standing-cover-mock-4.png" alt="Back + spine (standing)" loading="lazy">
+            <div class="gCap">Back + spine (standing)</div>
+          </div>
+
+          <div class="gItem" role="button" tabindex="0" data-full="assets/back-cover-and-spine.png" data-title="Back cover + spine">
+            <img src="assets/back-cover-and-spine.png" alt="Back cover + spine" loading="lazy">
+            <div class="gCap">Back cover + spine</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section about">
+        <div class="h">About the Author</div>
+        <div class="prose">
+          <p>
+            <strong>Bruce Walker</strong> is the author of <em>Before the Light Was Spoken</em>, <em>The Shofar and the Flame</em>. He has been married to his wife, Tonda, for 43 years. A small business owner for more than 25 years, he divides his time between his work and a family farm in the mountains, where life is shaped by stewardship, continuity, and generational care. Bruce and Tonda have three children and ten grandchildren. He stands behind this book and invites readers to encounter the work on its own terms.
+          </p>
+
+          <div class="fade-sep" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      © <span id="y"></span> — Before the Light Was Spoken
+    </footer>
+  </div>
+
+  <!-- ✅ Single reusable modal (Cover + Glimpses) -->
+  <div id="imageModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="modalPanel" role="document">
+      <div class="modalTop">
+        <div id="modalTitle" class="modalTitle">Preview</div>
+        <button id="closeModal" class="btn" type="button">Close</button>
+      </div>
+      <div class="modalBody">
+        <img id="modalImg" src="assets/front-cover-standing-mock-3.png" alt="Preview image" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Amazon URLs
+    const AMAZON_EBOOK_URL = "https://www.amazon.com/dp/B0GJN56DB9/ref=sr_1_8?dib=eyJ2IjoiMSJ9.W8LipnNz3OvzdzJa89y8N_DYviw3dCI7_J6nW5FTilNWMrw_NMkJGnmo09QTGAvDi_t10XsQ-AI72pqW5sPkkGT-8Ey5ubg12djsRafWcbRXkqmB_nh6bMnnt1RHvsmFnHDa08NSxHNKbuwG3AmpzuaOX_fHW0XELYzEtLcLEwM.GrsjOofHTppzNPjO2pAfKeuwdMl3RQbL6EwaDvh965k&dib_tag=se&qid=1769285309&refinements=p_27%3ABruce+Walker&s=digital-text&sr=1-8";
+    const AMAZON_PAPERBACK_URL = "https://www.amazon.com/dp/B0GJMQ7N8F/ref=sr_1_2?crid=26ZO6LWRKSAF9&dib=eyJ2IjoiMSJ9.GZ9WxmP_TSxO7McbwkDOvsYiA8oVb4vNRG_3qUAUM9M.itEr4ZNjwu987fme_mM4eSGDEWF_gzYHiwPL-tZgC1w&dib_tag=se&keywords=Before+the+light+was+spoken%2C+The+Shofar+and+the+Flame&nsdOptOutParam=true&qid=1769287733&s=books&sprefix=before+the+light+was+spoken%2C+the+shofar+and+the+flame%2Cstripbooks%2C182&sr=1-2";
+
+    [document.getElementById('ebookBtn'), document.getElementById('topEbookBtn')].forEach(b => b.href = AMAZON_EBOOK_URL);
+    [document.getElementById('paperbackBtn'), document.getElementById('topPaperbackBtn')].forEach(b => b.href = AMAZON_PAPERBACK_URL);
+
+    // Scroll lock preserving scroll position
+    let savedScrollY = 0;
+    let savedBodyTop = "";
+
+    function lockScroll() {
+      savedScrollY = window.scrollY || document.documentElement.scrollTop;
+      savedBodyTop = document.body.style.top;
+
+      document.body.style.position = "fixed";
+      document.body.style.top = `-${savedScrollY}px`;
+      document.body.style.left = "0";
+      document.body.style.right = "0";
+      document.body.style.width = "100%";
+    }
+
+    function unlockScroll() {
+      document.body.style.position = "";
+      document.body.style.top = savedBodyTop || "";
+      document.body.style.left = "";
+      document.body.style.right = "";
+      document.body.style.width = "";
+
+      window.scrollTo(0, savedScrollY);
+    }
+
+    // Single reusable modal
+    const modal = document.getElementById("imageModal");
+    const modalImg = document.getElementById("modalImg");
+    const modalTitle = document.getElementById("modalTitle");
+    const closeBtn = document.getElementById("closeModal");
+
+    function openImageModal(src, title){
+      modalImg.src = src;
+      modalImg.alt = title || "Preview image";
+      modalTitle.textContent = title || "Preview";
+      modal.setAttribute("aria-hidden","false");
+      lockScroll();
+      closeBtn.focus();
+    }
+
+    function closeImageModal(){
+      modal.setAttribute("aria-hidden","true");
+      unlockScroll();
+    }
+
+    closeBtn.addEventListener("click", closeImageModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeImageModal(); });
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.getAttribute("aria-hidden") === "false") closeImageModal();
+    });
+
+    // Cover opens in modal
+    document.getElementById("openCover").addEventListener("click", () => {
+      openImageModal("assets/front-cover-standing-mock-3.png", "Cover");
+    });
+
+    // Glimpses items open in modal
+    document.querySelectorAll(".gItem").forEach((card) => {
+      const src = card.getAttribute("data-full");
+      const title = card.getAttribute("data-title") || "Glimpses";
+
+      const open = () => openImageModal(src, title);
+
+      card.addEventListener("click", open);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          open();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
