@@ -293,9 +293,18 @@ footer{
   background: rgba(255,255,255,.40);
 }
 
+.tagline{
+  margin: 6px 0 14px;
+  font-family: var(--fontBody);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
 @media (max-width: 900px){
   .hero{ grid-template-columns: 1fr; }
   .title{ font-size: 38px; }
   .heroMedia{ order:-1; }
   .heroMedia img{ max-width: 420px; }
 }
+
