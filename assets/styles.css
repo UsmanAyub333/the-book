@@ -210,6 +210,36 @@ a{ color:inherit; text-decoration:none; }
   color: rgba(23,21,20,.7);
 }
 
+.songSection{
+  text-align:center;
+}
+.songSection .audioLink{
+  margin-top: 0;
+}
+
+.audioLink{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  margin-top: 18px;
+  font-size: 15px;
+  font-family: var(--fontSacred);
+  color: rgba(23,21,20,.72);
+  border-bottom: 1px solid rgba(23,21,20,.18);
+  padding-bottom: 2px;
+  transition: color .15s ease, border-color .15s ease;
+}
+.audioLink:hover{
+  color: rgba(23,21,20,.9);
+  border-color: rgba(23,21,20,.35);
+}
+.audioIcon{
+  width: 14px;
+  height: 14px;
+  display:block;
+  fill: currentColor;
+}
+
 .fade-sep{
   height: 1px;
   width: min(540px, 86%);
