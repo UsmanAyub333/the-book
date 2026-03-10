@@ -154,6 +154,12 @@ a{ color:inherit; text-decoration:none; }
   font-size: 18px;
   max-width: 70ch;
 }
+.heroNote{
+  margin: -2px 0 18px;
+  color: rgba(23,21,20,.78);
+  font-size: 17px;
+  max-width: 66ch;
+}
 
 .ctaCard{
   border-radius: 16px;
@@ -255,6 +261,31 @@ a{ color:inherit; text-decoration:none; }
   filter: drop-shadow(0 0 6px rgba(184,137,62,.12));
 }
 
+.reflectionLinks{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top: 28px;
+}
+
+.reflectionLinks a{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size: 14px;
+  font-family: var(--fontSacred);
+  color: rgba(23,21,20,.72);
+  border-bottom: 1px solid rgba(23,21,20,.18);
+  padding-bottom: 2px;
+  transition: color .15s ease, border-color .15s ease;
+}
+
+.reflectionLinks a:hover{
+  color: rgba(23,21,20,.9);
+  border-color: rgba(23,21,20,.35);
+}
+
 .actionsRow{
   display:flex;
   justify-content:center;
@@ -343,4 +374,5 @@ footer{
   .title{ font-size: 38px; }
   .heroMedia{ order:-1; }
   .heroMedia img{ max-width: 420px; }
+  .heroNote{ font-size: 16px; }
 }
