@@ -6,6 +6,8 @@
   --muted:rgba(23,21,20,.72);
   --hair:rgba(23,21,20,.14);
   --gold:#b8893e;
+  --link:#1f4674;
+  --linkHover:#173a62;
 
   --max: 1040px;
   --r: 18px;
@@ -230,14 +232,15 @@ a{ color:inherit; text-decoration:none; }
   margin-top: 18px;
   font-size: 15px;
   font-family: var(--fontSacred);
-  color: rgba(23,21,20,.72);
-  border-bottom: 1px solid rgba(23,21,20,.18);
+  font-weight: 500;
+  color: var(--link);
+  border-bottom: 1px solid rgba(49,92,154,.35);
   padding-bottom: 2px;
-  transition: color .15s ease, border-color .15s ease;
+  transition: color .15s ease, border-color .15s ease, text-decoration-color .15s ease;
 }
 .audioLink:hover{
-  color: rgba(23,21,20,.9);
-  border-color: rgba(23,21,20,.35);
+  color: var(--linkHover);
+  border-color: rgba(36,72,117,.55);
 }
 .audioIcon{
   width: 14px;
@@ -275,15 +278,16 @@ a{ color:inherit; text-decoration:none; }
   gap:6px;
   font-size: 14px;
   font-family: var(--fontSacred);
-  color: rgba(23,21,20,.72);
-  border-bottom: 1px solid rgba(23,21,20,.18);
+  font-weight: 500;
+  color: var(--link);
+  border-bottom: 1px solid rgba(49,92,154,.35);
   padding-bottom: 2px;
-  transition: color .15s ease, border-color .15s ease;
+  transition: color .15s ease, border-color .15s ease, text-decoration-color .15s ease;
 }
 
 .reflectionLinks a:hover{
-  color: rgba(23,21,20,.9);
-  border-color: rgba(23,21,20,.35);
+  color: var(--linkHover);
+  border-color: rgba(36,72,117,.55);
 }
 
 .actionsRow{
