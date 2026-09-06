@@ -182,20 +182,14 @@ a{ color:inherit; text-decoration:none; }
   max-width: 560px;
 }
 .ctaRow{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
-@media (min-width: 640px){
-  .ctaRow{ display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); }
-  .ctaRow .btn{ width:100%; min-width:0; padding-inline:8px; font-size:11px; }
-  .ctaRow .musicButton{ gap:4px; padding-inline:14px; }
-}
 .musicButton{
-  gap:8px;
-  color:#fff;
-  background:#a62d28;
-  border-color:#8d231f;
-  box-shadow:0 7px 18px rgba(119,27,23,.16);
+  gap:3px;
 }
-.musicButton:hover{ background:#8d231f; border-color:#741b18; }
-.musicIcon{ width:17px; height:17px; flex:0 0 17px; fill:currentColor; }
+.ctaRow .btn {
+  padding: 10px 10px;
+  font-size: 12px;
+}
+.musicIcon{ width:17px; height:17px; flex:0 0 17px; color:#e53935; fill:currentColor; }
 .note{
   margin-top: 10px;
   font-size: 12px;
@@ -404,4 +398,12 @@ footer{
   .heroMedia{ order:-1; }
   .heroMedia img{ max-width: 420px; }
   .heroNote{ font-size: 16px; }
+}
+
+@media (max-width: 700px){
+  .topbar{ flex-direction:column; align-items:stretch; }
+  .mainTopActions{ width:100%; flex-wrap:nowrap; justify-content:space-between; gap:6px; }
+  .mainTopActions .btn{ flex:1 1 0; min-width:0; padding:8px 4px; font-size:10px; }
+  .mainTopActions .musicButton{ gap:3px; }
+  .mainTopActions .musicIcon{ width:13px; height:13px; flex-basis:13px; }
 }
