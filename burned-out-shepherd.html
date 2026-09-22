@@ -12,7 +12,10 @@
   <meta property="og:title" content="For the Burned-Out Shepherd | Before the Light Was Spoken" />
   <meta property="og:description" content="A quiet reflection for pastors, ministry leaders, and weary shepherds seeking covenant, identity, and the Shepherd's voice beneath exhaustion." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/front-cover-standing-mock-3.png" />
+  <meta property="og:url" content="https://beforethelightwasspoken.com/burned-out-shepherd.html" />
+  <meta property="og:image" content="https://beforethelightwasspoken.com/assets/front-cover-standing-mock-3.png" />
+
+  <link rel="canonical" href="https://beforethelightwasspoken.com/burned-out-shepherd.html" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,9 +28,9 @@
 <body>
   <div class="wrap">
     <div class="topbar">
-      <a class="brand" href="index.html">Before the Light Was Spoken</a>
+      <a class="brand" href="/">Before the Light Was Spoken</a>
       <div class="topActions">
-        <a class="btn ghost" href="index.html">Back to main page</a>
+        <a class="btn ghost" href="/">Back to main page</a>
       </div>
     </div>
 
@@ -59,7 +62,7 @@
             </p>
 
             <p>
-              <a class="audioLink" href="index.html">Learn more about the book here.
+              <a class="audioLink" href="/">Learn more about the book here.
                 <svg class="audioIcon" aria-hidden="true" viewBox="0 0 24 24">
                   <path d="M7 7h10v10h-2V9.41l-9.3 9.3-1.4-1.42L13.59 8H7z"/>
                 </svg>
@@ -71,8 +74,9 @@
     </main>
 
     <footer>
-      © Before the Light Was Spoken
+      © <span id="y"></span> - Before the Light Was Spoken
     </footer>
   </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>

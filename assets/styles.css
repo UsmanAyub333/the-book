@@ -229,6 +229,11 @@ a{ color:inherit; text-decoration:none; }
   color: rgba(23,21,20,.88);
 }
 .prose p{ margin: 0 0 14px; }
+.writingMusicLink{
+  color:var(--link);
+  border-bottom:1px solid rgba(49,92,154,.35);
+}
+.writingMusicLink:hover{ color:var(--linkHover); border-color:rgba(36,72,117,.55); }
 
 .signature{
   display:inline-block;

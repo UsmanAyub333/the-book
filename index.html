@@ -12,7 +12,10 @@
   <meta property="og:title" content="Before the Light Was Spoken | Faith, Covenant, Church Hurt & Spiritual Identity" />
   <meta property="og:description" content="A reflective book by Bruce Walker on covenant, identity, and faith for those navigating spiritual confusion, church hurt, faith identity crisis, or ministry burnout while seeking deeper relationship with Elohiym." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/front-cover-standing-mock-3.png" />
+  <meta property="og:url" content="https://beforethelightwasspoken.com/" />
+  <meta property="og:image" content="https://beforethelightwasspoken.com/assets/front-cover-standing-mock-3.png" />
+
+  <link rel="canonical" href="https://beforethelightwasspoken.com/" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,10 +28,32 @@
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
-    "@type":"Book",
-    "name":"Before the Light Was Spoken",
-    "author":{"@type":"Person","name":"Bruce Walker"},
-    "image":"assets/front-cover-standing-mock-3.png"
+    "@graph":[
+      {
+        "@id":"https://beforethelightwasspoken.com/#book",
+        "@type":"Book",
+        "name":"Before the Light Was Spoken: The Shofar and the Flame",
+        "author":{"@id":"https://beforethelightwasspoken.com/#bruce-walker"},
+        "publisher":{"@id":"https://beforethelightwasspoken.com/#creation-origin-publishing"},
+        "isbn":"9798993945705",
+        "datePublished":"2026-01-22",
+        "inLanguage":"en",
+        "numberOfPages":228,
+        "url":"https://beforethelightwasspoken.com/",
+        "image":"https://beforethelightwasspoken.com/assets/front-cover-standing-mock-3.png",
+        "description":"A reflective book by Bruce Walker on covenant, identity, and faith for those navigating spiritual confusion, church hurt, faith identity crisis, or ministry burnout while seeking deeper relationship with Elohiym."
+      },
+      {
+        "@id":"https://beforethelightwasspoken.com/#bruce-walker",
+        "@type":"Person",
+        "name":"Bruce Walker"
+      },
+      {
+        "@id":"https://beforethelightwasspoken.com/#creation-origin-publishing",
+        "@type":"Organization",
+        "name":"Creation Origin Publishing"
+      }
+    ]
   }
   </script>
 
@@ -52,7 +77,7 @@
 <body>
   <div class="wrap">
     <div class="topbar">
-      <a class="brand" href="index.html">Before the Light Was Spoken</a>
+      <a class="brand" href="/">Before the Light Was Spoken</a>
       <div class="topActions mainTopActions">
         <a id="topPaperbackBtn" class="btn primary" href="#" target="_blank" rel="noopener noreferrer">Buy Paperback</a>
         <a id="topEbookBtn" class="btn" href="#" target="_blank" rel="noopener noreferrer">Buy Kindle eBook</a>
@@ -215,6 +240,19 @@
 
       <div class="hr"></div>
 
+      <div class="section">
+        <h2 class="h">Writing and Music</h2>
+        <div class="reading">
+          <div class="prose">
+            <p>
+              Before the Light Was Spoken: The Shofar and the Flame, written by Bruce Walker and published by Creation Origin Publishing, is part of a growing body of work expressed through writing, music, and visual media. An expanding catalogue of original songs explores many of the same themes of covenant, identity, remembrance, restoration, and awakening. The music and visual presentations can be explored through <a class="writingMusicLink" href="https://www.youtube.com/@CreationOriginPublishing" target="_blank" rel="noopener noreferrer">Creation Origin Publishing on YouTube</a>, with the broader Creation Origin work represented at <a class="writingMusicLink" href="https://creationorigin.com/" target="_blank" rel="noopener noreferrer">CreationOrigin.com</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
       <div class="section songSection">
         <a class="audioLink" href="assets/a-song-of-love.mp3">
           A Song of Love
@@ -247,7 +285,7 @@
     </div>
 
     <footer>
-      © <span id="y"></span> — Before the Light Was Spoken
+      © <span id="y"></span> - Before the Light Was Spoken
     </footer>
   </div>
 
