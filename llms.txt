@@ -16,11 +16,11 @@ Before the Light Was Spoken is the website for the book *Before the Light Was Sp
 ## Important public pages
 
 - https://beforethelightwasspoken.com/
-- https://beforethelightwasspoken.com/hurt-by-religion.html
-- https://beforethelightwasspoken.com/when-faith-becomes-confusing.html
-- https://beforethelightwasspoken.com/burned-out-shepherd.html
-- https://beforethelightwasspoken.com/library-availability.html
-- https://beforethelightwasspoken.com/retail-locations.html
+- https://beforethelightwasspoken.com/hurt-by-religion
+- https://beforethelightwasspoken.com/when-faith-becomes-confusing
+- https://beforethelightwasspoken.com/burned-out-shepherd
+- https://beforethelightwasspoken.com/library-availability
+- https://beforethelightwasspoken.com/retail-locations
 
 ## Related work
 
