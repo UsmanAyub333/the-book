@@ -190,6 +190,9 @@ a{ color:inherit; text-decoration:none; }
   font-size: 12px;
 }
 .musicIcon{ width:17px; height:17px; flex:0 0 17px; color:#e53935; fill:currentColor; }
+.musicIconLarge{ width:34px; height:34px; flex:0 0 34px; color:#e53935; fill:currentColor; }
+.musicIconFacebook {width:30px; height:30px; flex:0 0 30px; color:#2421cf; fill:currentColor; padding-top: 4px;}
+.musicIconRumble {width: 29px; height: 29px; margin-top: 3px;}
 .note{
   margin-top: 10px;
   font-size: 12px;
